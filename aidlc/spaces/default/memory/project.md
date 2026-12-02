@@ -16,6 +16,9 @@
 <!-- review in addition to the team's normal merge policy. -->
 <!-- A project that merges into another branch than team.md names says so on its own line, read before team.md's: -->
 <!-- - **Integration branch**: develop -->
+- **Integration branch**: master
+
+Polyrepo: one GitHub repository per service and infrastructure block in org `Hackathon-FIAP-SOAT-27` (`framefrog-*`), all cloned as siblings under `Hackathon-FIAP-SOAT-27/`. `master` is protected: changes enter through a PR with green CI (0 required approvals, solo developer). Commits follow Conventional Commits.
 
 ## Walking Skeleton
 
